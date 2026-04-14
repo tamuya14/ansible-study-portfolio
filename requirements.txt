@@ -106,7 +106,7 @@ pygments==2.20.0
     # via
     #   pytest
     #   rich
-pytest==9.0.2
+pytest==9.0.3
     # via pytest-testinfra
 pytest-testinfra==10.2.2
     # via -r requirements.in
